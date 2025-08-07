@@ -1,0 +1,8 @@
+C:\Users\603188\source\repos\day_3\day_3\obj\Debug\day_3.csproj.AssemblyReference.cache
+C:\Users\603188\source\repos\day_3\day_3\obj\Debug\day_3.csproj.CoreCompileInputs.cache
+C:\Users\603188\source\repos\day_3\day_3\bin\Debug\day_3.exe.config
+C:\Users\603188\source\repos\day_3\day_3\bin\Debug\day_3.exe
+C:\Users\603188\source\repos\day_3\day_3\bin\Debug\day_3.pdb
+C:\Users\603188\source\repos\day_3\day_3\obj\Debug\day_3.exe
+C:\Users\603188\source\repos\day_3\day_3\obj\Debug\day_3.pdb
+C:\Users\603188\source\repos\day_3\day_3\obj\Debug\day_3.exe.config

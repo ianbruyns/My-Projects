@@ -1,0 +1,8 @@
+C:\Users\603188\source\repos\DAY_2\DAY_2\bin\Debug\DAY_2.exe.config
+C:\Users\603188\source\repos\DAY_2\DAY_2\bin\Debug\DAY_2.exe
+C:\Users\603188\source\repos\DAY_2\DAY_2\bin\Debug\DAY_2.pdb
+C:\Users\603188\source\repos\DAY_2\DAY_2\obj\Debug\DAY_2.csproj.AssemblyReference.cache
+C:\Users\603188\source\repos\DAY_2\DAY_2\obj\Debug\DAY_2.csproj.CoreCompileInputs.cache
+C:\Users\603188\source\repos\DAY_2\DAY_2\obj\Debug\DAY_2.exe
+C:\Users\603188\source\repos\DAY_2\DAY_2\obj\Debug\DAY_2.pdb
+C:\Users\603188\source\repos\DAY_2\DAY_2\obj\Debug\DAY_2.exe.config
