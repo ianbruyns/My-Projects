@@ -1,0 +1,8 @@
+C:\Users\603188\source\repos\Day_9\Day_9\bin\Debug\Day_9.exe.config
+C:\Users\603188\source\repos\Day_9\Day_9\bin\Debug\Day_9.exe
+C:\Users\603188\source\repos\Day_9\Day_9\bin\Debug\Day_9.pdb
+C:\Users\603188\source\repos\Day_9\Day_9\obj\Debug\Day_9.csproj.AssemblyReference.cache
+C:\Users\603188\source\repos\Day_9\Day_9\obj\Debug\Day_9.csproj.CoreCompileInputs.cache
+C:\Users\603188\source\repos\Day_9\Day_9\obj\Debug\Day_9.exe
+C:\Users\603188\source\repos\Day_9\Day_9\obj\Debug\Day_9.pdb
+C:\Users\603188\source\repos\Day_9\Day_9\obj\Debug\Day_9.exe.config
