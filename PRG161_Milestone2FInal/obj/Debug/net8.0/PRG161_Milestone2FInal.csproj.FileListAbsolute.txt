@@ -1,0 +1,14 @@
+C:\Users\Tobie\source\repos\PRG161_Milestone2FInal\bin\Debug\net8.0\PRG161_Milestone2FInal.exe
+C:\Users\Tobie\source\repos\PRG161_Milestone2FInal\bin\Debug\net8.0\PRG161_Milestone2FInal.deps.json
+C:\Users\Tobie\source\repos\PRG161_Milestone2FInal\bin\Debug\net8.0\PRG161_Milestone2FInal.runtimeconfig.json
+C:\Users\Tobie\source\repos\PRG161_Milestone2FInal\bin\Debug\net8.0\PRG161_Milestone2FInal.dll
+C:\Users\Tobie\source\repos\PRG161_Milestone2FInal\bin\Debug\net8.0\PRG161_Milestone2FInal.pdb
+C:\Users\Tobie\source\repos\PRG161_Milestone2FInal\obj\Debug\net8.0\PRG161_Milestone2FInal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tobie\source\repos\PRG161_Milestone2FInal\obj\Debug\net8.0\PRG161_Milestone2FInal.AssemblyInfoInputs.cache
+C:\Users\Tobie\source\repos\PRG161_Milestone2FInal\obj\Debug\net8.0\PRG161_Milestone2FInal.AssemblyInfo.cs
+C:\Users\Tobie\source\repos\PRG161_Milestone2FInal\obj\Debug\net8.0\PRG161_Milestone2FInal.csproj.CoreCompileInputs.cache
+C:\Users\Tobie\source\repos\PRG161_Milestone2FInal\obj\Debug\net8.0\PRG161_Milestone2FInal.dll
+C:\Users\Tobie\source\repos\PRG161_Milestone2FInal\obj\Debug\net8.0\refint\PRG161_Milestone2FInal.dll
+C:\Users\Tobie\source\repos\PRG161_Milestone2FInal\obj\Debug\net8.0\PRG161_Milestone2FInal.pdb
+C:\Users\Tobie\source\repos\PRG161_Milestone2FInal\obj\Debug\net8.0\PRG161_Milestone2FInal.genruntimeconfig.cache
+C:\Users\Tobie\source\repos\PRG161_Milestone2FInal\obj\Debug\net8.0\ref\PRG161_Milestone2FInal.dll
